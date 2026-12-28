@@ -37,3 +37,19 @@
 
 /* Secure workspace invitation links */
 .invite-link{display:grid;gap:10px;margin:14px 0;padding:16px;border:1px solid #d7e2f0;border-radius:12px;background:#f7faff}.invite-link p{margin:0;line-height:1.6}.invite-link input{width:100%;min-width:0;padding:11px;border:1px solid #d7e2f0;border-radius:8px;background:white;color:#18365f}.invite-link button{justify-self:start;border:0;border-radius:8px;padding:10px 14px;background:#102b59;color:white;font-weight:600;cursor:pointer}.team-panel h3{margin:22px 0 10px;color:#18365f}
+
+/* Professional record editing dialogs */
+.modal-backdrop{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px;background:rgba(10,25,48,.55);backdrop-filter:blur(4px)}
+.edit-modal{width:min(720px,100%);max-height:min(88vh,900px);overflow:auto;background:#fff;border:1px solid #e3eaf3;border-radius:18px;padding:25px;box-shadow:0 24px 90px #061a383d}
+.modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:15px;border-bottom:1px solid #edf1f6}
+.modal-head small{font-size:9px;letter-spacing:1.6px;color:#a17d2c;font-weight:800}
+.modal-head h2{font:800 21px Manrope;color:#102b59;margin:6px 0 0}
+.modal-close{width:34px;height:34px;border:0;border-radius:9px;background:#f0f4f9;color:#51647f;font-size:23px;line-height:1}
+.modal-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;padding:8px 0 14px}
+.modal-fields label{min-width:0}
+.modal-fields label:has(textarea),.modal-fields label:has(select[name=status]),.modal-fields label:has(input[name=title]),.modal-fields label:has(input[name=full_name]),.modal-fields label:has(input[name=name]){grid-column:1/-1}
+.modal-fields textarea{min-height:105px}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;padding-top:15px;border-top:1px solid #edf1f6}
+.modal-actions button{min-width:110px}
+.secondary{border:1px solid #dce5ef;background:#fff;color:#50627b;padding:12px 16px;border-radius:9px;font-weight:700}
+@media(max-width:600px){.modal-backdrop{padding:10px;align-items:end}.edit-modal{max-height:92vh;border-radius:16px 16px 10px 10px;padding:19px}.modal-fields{grid-template-columns:1fr}.modal-fields label{grid-column:1/-1}.modal-actions button{flex:1}}
