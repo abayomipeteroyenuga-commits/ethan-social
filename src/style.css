@@ -34,3 +34,6 @@
 
 /* Workspace settings and account security */
 .settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.settings-grid .panel{min-width:0}.settings-grid .panel h2{color:#102b59}.settings-grid .editor{max-width:100%}.settings-grid input:disabled{color:#8794a7;background:#f4f7fb;cursor:not-allowed}.settings-grid code{font-size:11px;overflow-wrap:anywhere;color:#42658e}.settings-grid .notice{line-height:1.7}@media(max-width:760px){.settings-grid{grid-template-columns:1fr}}
+
+/* Secure workspace invitation links */
+.invite-link{display:grid;gap:10px;margin:14px 0;padding:16px;border:1px solid #d7e2f0;border-radius:12px;background:#f7faff}.invite-link p{margin:0;line-height:1.6}.invite-link input{width:100%;min-width:0;padding:11px;border:1px solid #d7e2f0;border-radius:8px;background:white;color:#18365f}.invite-link button{justify-self:start;border:0;border-radius:8px;padding:10px 14px;background:#102b59;color:white;font-weight:600;cursor:pointer}.team-panel h3{margin:22px 0 10px;color:#18365f}
