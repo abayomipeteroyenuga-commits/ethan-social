@@ -8,3 +8,23 @@
 .authbox{background:#fff;}
 .hero-logo{background:transparent;border:0;box-shadow:none;border-radius:0;}
 @media(max-width:680px){.auth{padding:0;background:#fff;}.auth-shell{min-height:100vh;border:0;border-radius:0;box-shadow:none;}.auth-visual{display:none;}}
+
+/* ETHAN GROW AI — open, borderless white authentication layout */
+.auth{display:grid;place-items:center;min-height:100vh;padding:0;background:#fff!important;}
+.auth-shell{width:100%;max-width:1440px;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,.82fr);gap:0;background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible;}
+.auth-visual{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:0;padding:36px clamp(24px,5vw,76px);background:#fff!important;border:0!important;}
+.visual-top,.visual-copy,.visual-footer{display:none!important;}
+.hero-logo{display:block;width:min(100%,680px);max-height:unset;height:auto;object-fit:contain;align-self:center;margin:0 auto;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;}
+.authbox{width:100%;max-width:520px;margin:auto;padding:48px clamp(24px,5vw,76px);background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;}
+.auth-kicker{color:#9a7928;}
+.tabs{display:flex;gap:28px;background:transparent!important;border:0!important;border-radius:0!important;padding:0;margin:24px 0 26px;}
+.tabs button{width:auto;flex:0 0 auto;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;padding:10px 0;color:#7b8797;}
+.tabs .on{color:#17345f;border-bottom-color:#2876d2!important;font-weight:700;}
+.authbox form{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;}
+.authbox label{background:transparent!important;border:0!important;box-shadow:none!important;}
+.authbox input{background:#fff;border:0;border-bottom:1px solid #dce4ef;border-radius:0;padding:14px 2px;box-shadow:none!important;}
+.authbox input:focus{border-bottom:2px solid #2876d2;background:#fff;box-shadow:none!important;}
+.authbox .primary{box-shadow:none;border-radius:5px;}
+.authbox .tiny,.auth-foot{background:transparent;border:0;box-shadow:none;}
+.mobile-brand{display:none!important;}
+@media(max-width:680px){.auth{padding:0!important;background:#fff!important;}.auth-shell{display:flex;flex-direction:column;justify-content:center;gap:0;min-height:100vh;border:0!important;border-radius:0!important;box-shadow:none!important;padding:20px 0;}.auth-visual{display:flex!important;padding:18px 24px 0;}.hero-logo{width:min(76vw,300px);max-height:none;margin:0 auto 10px;}.authbox{max-width:520px;padding:18px 28px 30px;margin:0 auto;}.mobile-brand{display:none!important;}.authbox .auth-foot{margin-top:24px;}}
