@@ -82,3 +82,21 @@
 .comment-form textarea{width:100%;min-height:92px}
 .comment-form-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px}
 @media(max-width:600px){.comment-meta{align-items:flex-start;flex-direction:column;gap:4px}.comment-form-foot{align-items:flex-start;flex-direction:column}.comment-form-foot button{width:100%}}
+
+/* Content version history */
+.history-open{border:1px solid #e4d9b7;background:#fffdf7;color:#8a6b22;border-radius:7px;padding:6px 9px;margin:2px;font-size:10px;font-weight:800;white-space:nowrap}
+.history-modal{width:min(820px,100%)}
+.history-modal .modal-head p{margin:7px 0 0;color:#8290a4;font-size:12px}
+.history-list{display:grid;gap:12px;max-height:65vh;overflow:auto;padding:3px 3px 12px}
+.version-card{border:1px solid #e4ebf4;border-radius:12px;padding:15px;background:#fff}
+.version-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.version-head strong{color:#173a68;font-size:13px}
+.version-head small,.version-author{font-size:10px;color:#8794a6}
+.version-type{display:inline-block;margin-left:9px;padding:4px 7px;border-radius:20px;background:#eef4fc;color:#426b9d;font-size:9px;font-weight:800}
+.version-author{margin-top:8px}
+.version-card h4{margin:11px 0 4px;color:#233d60;font-size:13px}
+.version-meta{color:#8492a5;font-size:10px}
+.version-body{max-height:140px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;color:#485b73;font-size:12px;line-height:1.65;margin:10px 0}
+.version-tags{font-size:10px;color:#2866a8;margin:8px 0}
+.version-restore{padding:9px 12px;font-size:11px;margin-top:5px}
+@media(max-width:600px){.version-head{align-items:flex-start;flex-direction:column;gap:5px}}
